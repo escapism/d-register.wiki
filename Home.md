@@ -1,7 +1,7 @@
 ## ヘッダー
 <img src="https://github.com/user-attachments/assets/09b5f25e-4ed4-455d-a3de-c629075df839" width="402" alt="">
 
-ヘッダーは全ての画面で共通です。サークル名は「設定」から変更できます。
+ヘッダーは全ての画面で共通です。サークル名は「<a href="https://github.com/escapism/d-register/wiki/設定">設定</a>」から変更できます。
 <dl>
 <dt>1. メニュー</dt>
 <dd>メニューの開閉ボタンです。</dd>
