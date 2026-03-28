@@ -1,3 +1,8 @@
+同人誌即売会用レジアプリ「Dレジ」のオンラインマニュアルです。  
+アプリ使用上の注意点はアプリ内の「このアプリについて」「ご利用上の注意」をご確認ください。
+
+マニュアルを読んでも不明な点があれば、作者[X (Twitter)](https://x.com/escapist_uco)か[マシュマロ](https://marshmallow-qa.com/escapist_uco)までお願いします（必ず質問にお答えできる保証はありません）。
+
 ## ヘッダー
 <img src="https://github.com/user-attachments/assets/09b5f25e-4ed4-455d-a3de-c629075df839" width="402" alt="">
 
